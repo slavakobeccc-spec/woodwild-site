@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WoodWild — Minecraft сервер</title>
+  <meta name="description" content="WoodWild — уютный Minecraft сервер. IP: 26.148.217.202:5555" />
+  <style>
+    :root {
+      --accent: #6b8e23;
+      --dark: #0f1720;
+      --muted: #9aa5af;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, Segoe UI, Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, #07101a 0%, #0b1b22 100%);
+      color: #e6eef3;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 36px auto;
+      padding: 24px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+    .logo {
+      width: 64px;
+      height: 64px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #c19a6b, #6b8e23);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      color: #07201a;
+      font-size: 20px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+    }
+    h1 { margin: 0; font-size: 32px; }
+    p.lead { color: var(--muted); margin: 6px 0 0; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 360px;
+      gap: 28px;
+      align-items: center;
+      margin-top: 28px;
+    }
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      padding: 20px;
+      border-radius: 14px;
+      box-shadow: 0 6px 30px rgba(0,0,0,0.5);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+    .server-ip {
+      font-family: monospace;
+      font-size: 18px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: rgba(0,0,0,0.25);
+      display: inline-block;
+    }
+    .ip-block {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      margin-top: 12px;
+    }
+    .btn {
+      background: var(--accent);
+      color: #07201a;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: none;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .btn:hover { transform: scale(1.05); }
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    img.hero-img {
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 6px 25px rgba(0,0,0,0.4);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">WW</div>
+        <div>
+          <h1>WoodWild</h1>
+          <p class="lead">Лучший Minecraft сервер — заходи и играй!</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h2>🌲 Присоединяйся к миру WoodWild</h2>
+        <p>
+          Добро пожаловать на WoodWild — сервер, где природа и приключения переплетаются.
+          Исследуй леса, строй города, выживай с друзьями и участвуй в эвентах.
+        </p>
+        <div class="ip-block">
+          <span class="server-ip">IP: 26.148.217.202:5555</span>
+          <button class="btn" onclick=\"navigator.clipboard.writeText('26.148.217.202:5555')\">📋 Скопировать</button>
+        </div>
+      </div>
+      <div class="card">
+        <img class="hero-img" src="https://static.planetminecraft.com/files/image/minecraft/project/2021/563/14658028_xl.jpg" alt="WoodWild server preview" />
+      </div>
+    </section>
+
+    <footer>© 2025 WoodWild Minecraft Server. Все права защищены.</footer>
+  </div>
+</body>
+</html>
